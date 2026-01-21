@@ -1,5 +1,5 @@
-﻿using Code.GiaiPT;
-using Code.Hinhtron;
+﻿using Code.BaiTap.GiaiPT;
+using Code.BaiTap.Hinhtron;
 using Code.OOP.Hinh;
 using Code.OOP.Xe;
 using Code.NapChongToanTu;
@@ -10,6 +10,8 @@ using Code.TapHop;
 using Code.Chuoi.RegexChuoi;
 using Code.Delegateee;
 using Code.Fileee;
+using Code.DriveInformation;
+using Code.BaiTap.Calculator;
 using System;
 
 namespace CoBan
@@ -18,7 +20,7 @@ namespace CoBan
     {
         static void Main()
         {
-            CopyFileExample.Run();
+            WriteFileArrayBinary.Run();
             Console.ReadLine();
         }
     }

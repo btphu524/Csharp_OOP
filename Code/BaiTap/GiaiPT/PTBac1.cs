@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Code.GiaiPT
+namespace Code.BaiTap.GiaiPT
 {
     internal class PTBac1
     {

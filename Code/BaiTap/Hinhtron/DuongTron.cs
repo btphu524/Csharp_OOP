@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Code.Hinhtron
+namespace Code.BaiTap.Hinhtron
 {
     internal class DuongTron
     {
