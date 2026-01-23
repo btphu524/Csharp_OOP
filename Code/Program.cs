@@ -12,6 +12,7 @@ using Code.Delegateee;
 using Code.Fileee;
 using Code.DriveInformation;
 using Code.BaiTap.Calculator;
+using Code.Folder;
 using System;
 
 namespace CoBan
@@ -20,7 +21,7 @@ namespace CoBan
     {
         static void Main()
         {
-            WriteFileArrayBinary.Run();
+            MyFileStream.Run();
             Console.ReadLine();
         }
     }
